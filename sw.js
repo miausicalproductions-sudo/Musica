@@ -1,5 +1,5 @@
 // Cache offline simples: funciona sem internet depois da primeira visita.
-const CACHE = 'rotina-vocal-v4';
+const CACHE = 'rotina-vocal-v5';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
